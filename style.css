@@ -669,7 +669,7 @@ button {
 
   background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='.35'/%3E%3C/svg%3E");
 
-  opacity: 0.08;;
+  opacity: 0.15;;
 
   mix-blend-mode:soft-light;
 
@@ -689,7 +689,7 @@ button {
  content:"";
  position:absolute;
  inset:0;
- background:rgba(0, 0, 0, 0.635);
+ background:rgba(13, 13, 13, 0.635);
  pointer-events:none;
  z-index:0;
 }
@@ -1076,30 +1076,30 @@ color:rgba(235, 212, 147, 0.009);
   }
 
   #within::after{
-    width:2200px;
-    height:2200px;
+    width:1800px;
+    height:1800px;
 
-    filter:blur(40px);
+    filter:blur(120px);
 
     background:radial-gradient(
       ellipse,
-      rgba(229,193,93,.45) 0%,
-      rgba(240,213,138,.20) 35%,
-      transparent 75%
+rgba(55, 8, 18, .95) 0%,
+rgba(120, 20, 40, .75) 35%
+      transparent 65%
     );
   }
 
   #within::before{
-    width:1800px;
-    height:1800px;
+    width:2000px;
+    height:2000px;
 
-    filter:blur(20px);
+    filter:blur(90px);
 
     background:radial-gradient(
       ellipse,
-      rgba(114,11,27,.60) 0%,
-      rgba(150,35,50,.40) 35%,
-      transparent 70%
+      rgba(131, 16, 33, 0.852) 0%,
+      rgba(101, 7, 20, 0.4) 35%,
+      transparent 60%
     );
   }
 
@@ -1151,7 +1151,7 @@ color:rgba(235, 212, 147, 0.009);
     TOPBAR - INSTA
 ===================================== */
 .social-link{
-  border:1px solid rgb(229, 102, 5);
+  border:1px solid rgb(174, 112, 112);
   border-radius:50%;
   width:36px;
   height:36px;
@@ -1167,7 +1167,7 @@ color:rgba(235, 212, 147, 0.009);
   font-size:13px;
   letter-spacing:.12em;
 
-  color:#e0720a;
+  color:#ac9294;
   opacity:.65;
 
   margin-right:32px;
@@ -1207,7 +1207,7 @@ color:rgba(235, 212, 147, 0.009);
 
 /* OPEN CALL MODAL */
 .open-call-btn{
-  background: linear-gradient(180deg, #baaa8e 0%, #b79c6a 55%, #c6a469 100%);
+  background: linear-gradient(180deg, #74634a 0%, #6d593b 55%, #7c6543 100%);
   color:#16110A;
 
   border:1px solid #ac9d81;
@@ -1231,8 +1231,8 @@ color:rgba(235, 212, 147, 0.009);
 
 
 .open-call-btn:hover{
-  background:#D6B87B;
-  border-color:#D6B87B;
+  background:#8e794f;
+  border-color:#937d50;
   color:#16110A;
 }
 
@@ -1609,3 +1609,4 @@ color:rgba(235, 212, 147, 0.009);
     background-attachment: scroll !important;
   }
 }
+
