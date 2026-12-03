@@ -689,7 +689,7 @@ button {
  content:"";
  position:absolute;
  inset:0;
- background:rgba(0,0,0,.30);
+ background:rgba(0, 0, 0, 0.635);
  pointer-events:none;
  z-index:0;
 }
@@ -961,8 +961,8 @@ body{
 
   background:radial-gradient(
     ellipse,
-    rgba(229, 193, 93, 0.15) 0%,
-    rgba(240,213,138,.04) 35%,
+    rgba(90,15,25,.22) 0%,
+    rgba(120,25,35,.08) 35%,
     transparent 75%
   );
 
