@@ -685,6 +685,15 @@ button {
 
 }
 
+#behind-the-curtain::after{
+ content:"";
+ position:absolute;
+ inset:0;
+ background:rgba(0,0,0,.30);
+ pointer-events:none;
+ z-index:0;
+}
+
 /* PHRASE ROUGE */
 .btc-highlight{
   display:block;
