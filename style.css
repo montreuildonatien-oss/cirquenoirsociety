@@ -961,8 +961,9 @@ body{
 
   background:radial-gradient(
     ellipse,
-    rgba(90,15,25,.22) 0%,
-    rgba(120,25,35,.08) 35%,
+ rgba(65,8,18,.25) 0%,
+
+ rgba(95,18,28,.10) 35%,
     transparent 75%
   );
 
